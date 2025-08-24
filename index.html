@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Profile - TLT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <header class="page-header">
+            <div class="tlt-logo">
+                <img src="assets/theleadershipthread-full-white 1.png" alt="The Leadership Thread Logo" class="logo-image">
+            </div>
+
+            <div class="user-info-container">
+                <div class="user-info">
+                    <div class="avatar">
+                        <img src="assets/Avatar.png" alt="User Avatar" class="avatar-image">
+                    </div>
+                    
+                    <div class="top-nav">
+                        <span class="nav-text">Dr. John Doe</span>
+                        <div class="chevron-down">
+                            <img src="assets/chevron-down-black.png" alt="Chevron Down" class="chevron-icon">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="moonshot-logo">
+                    <img src="assets/moonshot-logo-wide 1.png" alt="Moonshot Logo" class="moonshot-logo-image">
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <img src="assets/menu.png" alt="Menu" class="menu-icon">
+                </div>
+            </div>
+        </header>
+
+        <section class="form-section">
+            <div class="form-content">
+                <div class="form-header">
+                    <h1 class="form-title">Create Your Profile</h1>
+                </div>
+
+                <form class="form-container">
+                    <div class="form-group">
+                        <label class="section-label">Your Name</label>
+                        
+                        <div class="name-fields">
+                            <div class="input-field">
+                                <input type="text" placeholder="First Name" class="form-input">
+                            </div>
+                            <div class="input-field">
+                                <input type="text" placeholder="Last Name" class="form-input">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="section-label">Contact Details</label>
+                        
+                        <div class="contact-fields">
+                            <div class="input-field">
+                                <input type="email" placeholder="Email" class="form-input">
+                            </div>
+                            <div class="input-field">
+                                <input type="tel" placeholder="Mobile No" class="form-input">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="section-label">Select Primary Role</label>
+                        
+                        <div class="role-fields">
+                            <div class="input-field">
+                                <label class="input-label">Role</label>
+                                <div class="dropdown-input" onclick="toggleDropdown('roles-dropdown')">
+                                    <span class="dropdown-text">Select Role</span>
+                                    <div class="chevron-down">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M4 6L8 10L12 6" stroke="#8E8F8F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                
+                                <div class="dropdown-menu" id="roles-dropdown">
+                                    <div class="dropdown-container">
+                                        <div class="dropdown-section">
+                                            <div class="dropdown-header">Specialist</div>
+                                            <div class="dropdown-list">
+                                                <div class="dropdown-item" data-role="Specialist (Owner)">Owner</div>
+                                                <div class="dropdown-item" data-role="Specialist (Partner)">Partner</div>
+                                                <div class="dropdown-item" data-role="Specialist (Associate)">Associate</div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="dropdown-section">
+                                            <div class="dropdown-header">Others</div>
+                                            <div class="dropdown-list">
+                                                <div class="dropdown-item" data-role="Hygienist">Hygienist</div>
+                                                <div class="dropdown-item" data-role="Practice Success Director">Practice Success Director</div>
+                                                <div class="dropdown-item" data-role="Strategic Growth Partner">Strategic Growth Partner</div>
+                                                <div class="dropdown-item" data-role="Treatment Consultant">Treatment Consultant</div>
+                                                <div class="dropdown-item" data-role="Custom Role">Custom Role</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="input-field">
+                                <label class="input-label">Specialty Type</label>
+                                <div class="dropdown-input" onclick="toggleDropdown('specialty-dropdown')">
+                                    <span class="dropdown-text">Select Specialty</span>
+                                    <div class="chevron-down">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M4 6L8 10L12 6" stroke="#8E8F8F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                
+                                <div class="dropdown-menu" id="specialty-dropdown">
+                                    <div class="dropdown-container">
+                                        <div class="dropdown-list">
+                                            <div class="dropdown-item" data-specialty="Periodontics">Periodontics</div>
+                                            <div class="dropdown-item" data-specialty="Endodontics">Endodontics</div>
+                                            <div class="dropdown-item" data-specialty="Oral Surgeon">Oral Surgeon</div>
+                                            <div class="dropdown-item" data-specialty="Prosthodontics">Prosthodontics</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="checkbox-container">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox-input">
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">Is this user a producer?</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="section-label">Select Location</label>
+                        
+                        <div class="location-fields">
+                            <div class="input-field">
+                                <div class="dropdown-input">
+                                    <span class="dropdown-text">Select</span>
+                                    <div class="chevron-down">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M4 6L8 10L12 6" stroke="#8E8F8F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="input-field">
+                                <div class="dropdown-input">
+                                    <span class="dropdown-text">Select</span>
+                                    <div class="chevron-down">
+                                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                            <path d="M4 6L8 10L12 6" stroke="#8E8F8F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="button-container">
+                        <button type="button" class="btn btn-outline">Cancel</button>
+                        <button type="button" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function toggleDropdown(dropdownId) {
+            const dropdown = document.getElementById(dropdownId);
+            const allDropdowns = document.querySelectorAll('.dropdown-menu');
+            
+            allDropdowns.forEach(dd => {
+                if (dd.id !== dropdownId) {
+                    dd.classList.remove('show');
+                }
+            });
+            
+            dropdown.classList.toggle('show');
+        }
+        
+        function selectRole(roleText, dropdownId) {
+            const dropdown = document.getElementById(dropdownId);
+            const dropdownInput = dropdown.previousElementSibling;
+            const dropdownText = dropdownInput.querySelector('.dropdown-text');
+            
+            dropdownText.textContent = roleText;
+            dropdownText.classList.add('selected'); 
+            
+            dropdown.classList.remove('show');
+        }
+        
+        function selectSpecialty(specialtyText, dropdownId) {
+            const dropdown = document.getElementById(dropdownId);
+            const dropdownInput = dropdown.previousElementSibling;
+            const dropdownText = dropdownInput.querySelector('.dropdown-text');
+            
+            dropdownText.textContent = specialtyText;
+            dropdownText.classList.add('selected');
+            
+            dropdown.classList.remove('show');
+        }
+        
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('.dropdown-input')) {
+                document.querySelectorAll('.dropdown-menu').forEach(dd => {
+                    dd.classList.remove('show');
+                });
+            }
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const roleItems = document.querySelectorAll('#roles-dropdown .dropdown-item');
+            roleItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const roleText = this.getAttribute('data-role');
+                    selectRole(roleText, 'roles-dropdown');
+                });
+            });
+            
+            const specialtyItems = document.querySelectorAll('#specialty-dropdown .dropdown-item');
+            specialtyItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const specialtyText = this.getAttribute('data-specialty');
+                    selectSpecialty(specialtyText, 'specialty-dropdown');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+Frontend Assignment Brief: Create Your Profile Page
+
+Objective:
+Convert the provided Figma screen into responsive HTML/CSS (Desktop + Mobile views).
+
+Assets Provided:
+Figma file
+
+Scope of Work:
+You are required to build the frontend (HTML + CSS) version of the "Create Your Profile" page from the attached Figma reference.
+
+Task Requirements:
+Responsiveness
+Create two breakpoints: Desktop and Mobile.
+Desktop view (as shown on the left in the image).
+Mobile view (as shown on the right in the image).
+Page Components to Include
+Top Header (Logo, Title, User Info)
+Form Layout:
+First Name & Last Name
+Email & Mobile No
+Role (dropdown), Specialty Type (dropdown)
+“Is this user a producer?” checkbox
+Location (two dropdowns)
+Cancel and Submit buttons
+Design Guidelines
+Maintain visual hierarchy (font sizes, spacing, padding, alignment)
+Keep consistent color scheme (dark background, light text fields)
+Use standard fonts and rounded input fields as seen in Figma
+Match button styles and placements as closely as possible
+Functionality
+Static HTML/CSS only (no JavaScript needed for this task)
+Dropdowns and checkbox must be styled but do not need to function dynamically
+Code Quality
+Semantic HTML5 structure
+Well-structured, readable CSS (preferably separate file)
+Use Flexbox or Grid for layout
+Mobile version should not scroll horizontally
+Typography
+Font Family: Likely Inter or a similar clean sans-serif font
+Font Weights
+Headings (e.g., "Create Your Profile"): SemiBold / Bold
+Labels (e.g., "Your Name", "Select Primary Role"): Medium / 500
+Input text and button labels: Regular / 400
+Font Sizes
+Heading: 24px
+Labels & Input Placeholder Text: 14px
+Button Text: 14px
+Colors
+Background Color (Form Section): #2B414F (Dark Slate Blue tone)
+Text Colors
+Headings: #FFFFFF
+Labels: #C6B98B (Gold tone)
+Input Text & Placeholder: #999999
+Button Colors
+Submit Button: Background #295BFF, Text #FFFFFF
+Cancel Button: Transparent with white border and white text
+Spacing & Layout
+Form Field Padding (inside inputs): 12px vertical, 16px horizontal (estimated)
+Section Padding (overall page)
+Top: 32px
+Left/Right: 40px
+Gap Between Fields: ~24px vertically
+Button Spacing: At least 16px between “Cancel” and “Submit”
+Additional Notes
+Form has rounded corners with a radius of around 8px
+Buttons and dropdowns have a consistent height of approximately 40px
+
+Time Limit: 2 Days
+
+Please submit:
+HTML and CSS files (ZIP or shared folder)
+A hosted version (CodePen/GitHub Pages/Netlify) or any other you're comfortable with

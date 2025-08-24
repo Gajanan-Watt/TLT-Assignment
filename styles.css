@@ -1,0 +1,984 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #FFFFFF;
+    color: #2B414F;
+    line-height: 1.5;
+}
+
+.main-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px;
+    gap: 201px;
+    width: 1280px;
+    height: 95px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E5E7EB;
+    margin: 0 auto;
+}
+
+.tlt-logo {
+    position: relative;
+    width: 168.38px;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+
+.logo-image {
+    position: absolute;
+    left: 0%;
+    right: 0%;
+    top: 0%;
+    bottom: 0%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.user-info-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 48px;
+    width: 274px;
+    height: 63px;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 4px;
+    width: 184px;
+    height: 40px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+
+.avatar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    width: 40px;
+    height: 40px;
+    border-radius: 200px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    overflow: hidden;
+}
+
+.avatar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 200px;
+}
+
+.top-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 8px;
+    gap: 4px;
+    width: 140px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+}
+
+.top-nav:hover {
+    background-color: #F3F4F6;
+}
+
+.nav-text {
+    width: 100px;
+    height: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #2B414F;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    white-space: nowrap;
+}
+
+.chevron-down {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    position: relative;
+}
+
+.chevron-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Moonshot Logo */
+.moonshot-logo {
+    width: 56px;
+    height: 63px;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.moonshot-logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transition: transform 0.2s ease;
+}
+
+.moonshot-logo:hover .moonshot-logo-image {
+    transform: scale(1.05);
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 0px 0px 0px;
+    gap: 24px;
+    width: 100%;
+    flex: 1;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 24px;
+    width: 100%;
+    max-width: 1256px;
+    background: #2B414F;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 8px 8px 0px 0px;
+    margin: 0 auto;
+}
+
+.form-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    height: 32px;
+}
+
+.form-title {
+    width: 100%;
+    height: 32px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+/* Section Label */
+.section-label {
+    width: 100%;
+    height: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C6B98B;
+    display: flex;
+    align-items: center;
+}
+
+/* Name Fields */
+.name-fields {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    height: 40px;
+}
+
+/* Contact Fields */
+.contact-fields {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    height: 40px;
+}
+
+/* Role Fields */
+.role-fields {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    height: 66px;
+}
+
+/* Location Fields */
+.location-fields {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 12px;
+    width: 100%;
+    height: 40px;
+}
+
+/* Input Field */
+.input-field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 6px;
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+
+/* Input Label */
+.input-label {
+    width: 100%;
+    height: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #CDDBE4;
+    display: flex;
+    align-items: center;
+}
+
+/* Form Input */
+.form-input {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    width: 100%;
+    height: 36px;
+    border: 1px solid #999999;
+    border-radius: 8px;
+    background: transparent;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #999999;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+    border-color: #295BFF;
+    color: #FFFFFF;
+}
+
+.form-input::placeholder {
+    color: #999999;
+}
+
+/* Dropdown Input */
+.dropdown-input {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    width: 100%;
+    height: 36px;
+    border: 1px solid #999999;
+    border-radius: 8px;
+    background: #2B414F; /* Dark teal background to match the image */
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.dropdown-input:hover {
+    border-color: #295BFF;
+}
+
+.dropdown-text {
+    width: 100%;
+    height: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #999999;
+    display: flex;
+    align-items: center;
+}
+
+/* Selected dropdown text */
+.dropdown-text.selected {
+    color: #FFFFFF;
+    font-weight: 500; /* Slightly bolder for selected text */
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    margin-top: 4px;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+/* Roles Dropdown */
+#roles-dropdown .dropdown-container {
+    box-sizing: border-box;
+    position: relative;
+    width: 320px;
+    height: 356px;
+    background: #2B414F;
+    border: 1px solid rgba(223, 228, 234, 0.2);
+    box-shadow: -1px 21px 45px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+
+/* Specialty Type Dropdown */
+#specialty-dropdown .dropdown-container {
+    box-sizing: border-box;
+    position: relative;
+    width: 320px;
+    height: 144px;
+    background: #2B414F;
+    border: 1px solid rgba(223, 228, 234, 0.2);
+    box-shadow: -1px 21px 45px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+
+/* Dropdown Section */
+.dropdown-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    width: 320px;
+}
+
+/* Dropdown Header */
+.dropdown-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 16px;
+    width: 320px;
+    height: 34px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 18px;
+    color: #8E8F8F;
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+/* Role Options Container */
+.dropdown-section:first-child .dropdown-list {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    width: 320px;
+    height: 108px;
+    border-bottom: 1px solid #466A81;
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+/* Dropdown List */
+.dropdown-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    width: 320px;
+}
+
+/* Dropdown Item */
+.dropdown-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 16px;
+    width: 320px;
+    height: 36px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+}
+
+.dropdown-item:active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Checkbox Container */
+.checkbox-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 8px;
+    width: 179px;
+    height: 20px;
+    margin-top: 24px;
+}
+
+/* Checkbox Label */
+.checkbox-label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* Checkbox Input */
+.checkbox-input {
+    display: none;
+}
+
+/* Checkbox Custom */
+.checkbox-custom {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    background: transparent;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.checkbox-input:checked + .checkbox-custom {
+    background: #295BFF;
+    border-color: #295BFF;
+}
+
+.checkbox-input:checked + .checkbox-custom::after {
+    content: '';
+    position: relative;
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Checkbox Text */
+.checkbox-text {
+    width: 155px;
+    height: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0px;
+    gap: 16px;
+    width: 100%;
+    height: 36px;
+}
+
+/* Button Base */
+.btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 48px;
+    gap: 8px;
+    height: 36px;
+    border-radius: 8px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    outline: none;
+}
+
+/* Primary Button */
+.btn-primary {
+    background: #295BFF;
+    border: 1px solid #295BFF;
+    color: #FFFFFF;
+    width: 144px;
+}
+
+.btn-primary:hover {
+    background: #1E40AF;
+    border-color: #1E40AF;
+}
+
+/* Outline Button */
+.btn-outline {
+    background: #2B414F;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    width: 143px;
+}
+
+.btn-outline:hover {
+    background: #1F2937;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+    display: none;
+    width: 24px;
+    height: 24px;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    position: relative;
+    cursor: pointer;
+    padding: 0px;
+    background: none;
+    border: none;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(70, 106, 129, 0.1);
+    border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+    .page-header {
+        width: 100%;
+        gap: 100px;
+        padding: 16px 24px;
+    }
+    
+    .form-content {
+        margin: 0 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Mobile Layout */
+    .main-container {
+        width: 390px;
+        margin: 0 auto;
+    }
+    
+    .page-header {
+        width: 390px;
+        height: 95px;
+        padding: 16px;
+        gap: 4px;
+        position: relative;
+        justify-content: center;
+    }
+    
+    .tlt-logo {
+        margin: 0px 110px 0px 0px;
+        order: 0;
+    }
+    
+    .user-info-container {
+        margin: 0 auto;
+        width: 80px;
+        height: 40px;
+        gap: 16px;
+        order: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        padding: 0px;
+        position: relative;
+    }
+    
+    .user-info {
+        width: 40px;
+        height: 40px;
+        gap: 0px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        padding: 0px;
+    }
+    
+    .avatar {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        flex: none;
+        order: 0;
+        flex-grow: 0;
+        border-radius: 200px;
+        overflow: hidden;
+    }
+    
+    .top-nav {
+        display: none;
+    }
+    
+    .moonshot-logo {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+        width: 24px;
+        height: 24px;
+        flex: none;
+        order: 1;
+        flex-grow: 0;
+        position: relative;
+        cursor: pointer;
+        padding: 0px;
+        background: none;
+        border: none;
+        margin: 0;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(70, 106, 129, 0.1);
+        border-radius: 4px;
+    }
+    
+    .mobile-menu-btn img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+    }
+    
+    .menu-icon {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+        border-radius: 2px;
+        background-color: white;
+    }
+    
+    .form-section {
+        padding: 12px 0px 0px 0px;
+        width: 390px;
+        margin: 0 auto;
+    }
+    
+    .form-content {
+        width: 390px;
+        padding: 24px;
+        margin: 0;
+        border-radius: 8px 8px 0px 0px;
+    }
+    
+    .form-header {
+        width: 342px;
+        height: 32px;
+    }
+    
+    .form-container {
+        width: 342px;
+    }
+    
+    .form-group {
+        width: 342px;
+    }
+    
+    .section-label {
+        width: 342px;
+    }
+    
+    /* Mobile Form Fields */
+    .name-fields,
+    .contact-fields,
+    .role-fields,
+    .location-fields {
+        flex-direction: column;
+        gap: 24px;
+        width: 342px;
+    }
+    
+    .name-fields {
+        height: 88px;
+    }
+    
+    .contact-fields {
+        height: 88px;
+    }
+    
+    .role-fields {
+        height: 130px;
+    }
+    
+    .location-fields {
+        height: 88px;
+        gap: 24px;
+    }
+    
+    .input-field {
+        width: 342px;
+        height: 40px;
+    }
+    
+    /* Add gap between Role and Specialty Type in mobile */
+    .role-fields .input-field:first-child {
+        margin-bottom: 24px;
+    }
+    
+    .input-field:last-child {
+        margin-bottom: 0;
+    }
+    
+    .form-input,
+    .dropdown-input {
+        width: 342px;
+        height: 36px;
+    }
+    
+    .dropdown-text {
+        width: 310px;
+    }
+    
+    .checkbox-container {
+        width: 342px;
+        height: 20px;
+        margin-top: 24px;
+    }
+    
+    .button-container {
+        width: 342px;
+        height: 40px;
+        gap: 12px;
+    }
+    
+    .btn {
+        flex: 1;
+        width: 163px;
+        height: 36px;
+    }
+    
+    /* .btn-outline {
+        width: 165px;
+    }
+    
+    .btn-primary {
+        width: 165px;
+    } */
+    
+    /* Mobile Dropdown Adjustments */
+    #roles-dropdown .dropdown-container,
+    #specialty-dropdown .dropdown-container {
+        width: 342px;
+        left: 0;
+    }
+    
+    .dropdown-section,
+    .dropdown-header,
+    .dropdown-list,
+    .dropdown-item {
+        width: 342px;
+    }
+}
+
+@media (max-width: 390px) {
+    .main-container {
+        width: 100%;
+    }
+    
+    .page-header {
+        width: 100%;
+    }
+    
+    .form-section {
+        width: 100%;
+    }
+    
+    .form-content {
+        width: 100%;
+    }
+    
+    .form-header,
+    .form-container,
+    .form-group,
+    .section-label,
+    .name-fields,
+    .contact-fields,
+    .role-fields,
+    .location-fields,
+    .input-field,
+    .button-container {
+        width: 100%;
+    }
+    
+    .form-input,
+    .dropdown-input {
+        width: 100%;
+    }
+}
+
+/* Focus States and Accessibility */
+.form-input:focus,
+.dropdown-input:focus {
+    outline: 2px solid #295BFF;
+    outline-offset: 2px;
+}
+
+.btn:focus {
+    outline: 2px solid #295BFF;
+    outline-offset: 2px;
+}
+
+/* Hover Effects */
+.input-field:hover .form-input,
+.input-field:hover .dropdown-input {
+    border-color: #295BFF;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F1F1F1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C1C1C1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #A8A8A8;
+}
